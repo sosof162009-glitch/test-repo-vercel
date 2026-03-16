@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub + Vercel Test</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+            background: linear-gradient(135deg, #1e3a5f 0%, #0d2137 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+        }
+        .container {
+            text-align: center;
+            padding: 2rem;
+            max-width: 600px;
+        }
+        .success-icon {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+        }
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        .status {
+            background: rgba(255,255,255,0.1);
+            padding: 1.5rem;
+            border-radius: 12px;
+            margin-top: 2rem;
+        }
+        .status-item {
+            display: flex;
+            align-items: center;
+            margin: 0.5rem 0;
+            gap: 0.5rem;
+        }
+        .check { color: #4ade80; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="success-icon">🚀</div>
+        <h1>GitHub + Vercel = ✅</h1>
+        <p>تم ربط كل شي بنجاح!</p>
+        
+        <div class="status">
+            <div class="status-item"><span class="check">✓</span> GitHub Repo Created</div>
+            <div class="status-item"><span class="check">✓</span> Code Pushed</div>
+            <div class="status-item"><span class="check">✓</span> Vercel Deployed</div>
+        </div>
+    </div>
+</body>
+</html>
